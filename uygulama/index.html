@@ -1,50 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
-  <base href="/uygulama/">
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Soruların fotoğrafını çek; test, PDF ve optik cevap kâğıdını hazırla. Öğretmenler için ücretsiz.">
-  <meta name="theme-color" content="#2B59C3">
-
-  <!-- Ana ekrana eklenince uygulama gibi açılsın (iPhone). -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Test Hazırla">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Test Hazırla</title>
-  <link rel="manifest" href="manifest.json">
-
-  <!-- Soru kırpma ekranı (image_cropper web). -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.2/cropper.min.js"></script>
-
-  <style>
-    body { margin: 0; background: #ffffff; }
-    #yukleniyor {
-      position: fixed; inset: 0; display: flex; flex-direction: column;
-      align-items: center; justify-content: center; gap: 16px;
-      font-family: -apple-system, system-ui, sans-serif; color: #2B59C3;
-    }
-    #yukleniyor img { width: 96px; height: 96px; border-radius: 22px; }
-  </style>
+<meta charset="utf-8">
+<title>Test Hazırla</title>
+<meta http-equiv="refresh" content="0; url=https://testhazirla.web.app/">
+<link rel="canonical" href="https://testhazirla.web.app/">
 </head>
 <body>
-  <div id="yukleniyor">
-    <img src="icons/Icon-192.png" alt="">
-    <div>Test Hazırla açılıyor…</div>
-  </div>
-  <script>
-    window.addEventListener('flutter-first-frame', function () {
-      var el = document.getElementById('yukleniyor');
-      if (el) el.remove();
-    });
-  </script>
-  <script src="flutter_bootstrap.js" async></script>
+<p>Test Hazırla taşındı: <a href="https://testhazirla.web.app/">testhazirla.web.app</a></p>
 </body>
 </html>
